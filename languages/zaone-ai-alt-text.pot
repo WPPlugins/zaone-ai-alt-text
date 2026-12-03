@@ -1,0 +1,969 @@
+# Copyright (C) 2026 ZA-ONE
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ZA-ONE AI Alt Text 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zaone-ai-alt-text\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-05T02:56:09+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: zaone-ai-alt-text\n"
+
+#. Plugin Name of the plugin
+#: zaone-ai-alt-text.php
+msgid "ZA-ONE AI Alt Text"
+msgstr ""
+
+#. Description of the plugin
+#: zaone-ai-alt-text.php
+msgid "Write alternative text for the images in your media library with Claude: one image at a time, automatically on upload, or for all images without text. You check, edit or undo every text."
+msgstr ""
+
+#. Author of the plugin
+#: zaone-ai-alt-text.php
+msgid "ZA-ONE"
+msgstr ""
+
+#. Author URI of the plugin
+#: zaone-ai-alt-text.php
+msgid "https://zone-web.jp"
+msgstr ""
+
+#: includes/class-zaat-admin.php:39
+#: includes/class-zaat-admin.php:179
+#: includes/class-zaat-admin.php:421
+#: includes/class-zaat-admin.php:444
+msgid "Alternative text"
+msgstr ""
+
+#: includes/class-zaat-admin.php:40
+#: includes/class-zaat-media.php:177
+#: includes/class-zaat-media.php:181
+msgid "Alt text"
+msgstr ""
+
+#: includes/class-zaat-admin.php:48
+msgid "Open"
+msgstr ""
+
+#: includes/class-zaat-admin.php:77
+#: includes/class-zaat-media.php:223
+msgid "Generate with AI"
+msgstr ""
+
+#: includes/class-zaat-admin.php:78
+msgid "Regenerate with AI"
+msgstr ""
+
+#: includes/class-zaat-admin.php:79
+#: includes/class-zaat-admin.php:134
+msgid "Writing…"
+msgstr ""
+
+#: includes/class-zaat-admin.php:80
+msgid "Written by AI. Check it and edit it if needed."
+msgstr ""
+
+#: includes/class-zaat-admin.php:81
+msgid "Undo"
+msgstr ""
+
+#: includes/class-zaat-admin.php:82
+msgid "Mark as decorative (leave empty)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:83
+msgid "Judged decorative: the text is left empty."
+msgstr ""
+
+#. translators: %s: words written in the image
+#: includes/class-zaat-admin.php:85
+#, php-format
+msgid "Text in the image: %s"
+msgstr ""
+
+#: includes/class-zaat-admin.php:86
+msgid "Back to the previous text."
+msgstr ""
+
+#: includes/class-zaat-admin.php:87
+msgid "Already saved to the image. If you change the text, press \"Update\"."
+msgstr ""
+
+#: includes/class-zaat-admin.php:88
+msgid "Enter the API key on the Settings tab first."
+msgstr ""
+
+#: includes/class-zaat-admin.php:89
+#: includes/class-zaat-admin.php:392
+msgid "Open the Settings tab"
+msgstr ""
+
+#: includes/class-zaat-admin.php:90
+msgid "Something went wrong. Reload the page and try again."
+msgstr ""
+
+#: includes/class-zaat-admin.php:91
+msgid "Writing alt text…"
+msgstr ""
+
+#: includes/class-zaat-admin.php:92
+msgid "Alt text written (not checked)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:93
+msgid "Alt text not written"
+msgstr ""
+
+#. translators: %d: number of images
+#: includes/class-zaat-admin.php:95
+#: includes/class-zaat-admin.php:402
+#, php-format
+msgid "Generate for %d image"
+msgid_plural "Generate for %d images"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-zaat-admin.php:96
+#: includes/class-zaat-admin.php:374
+msgid "There are no images without alternative text here."
+msgstr ""
+
+#. translators: 1: number of images, 2: images left today
+#: includes/class-zaat-admin.php:98
+#: includes/class-zaat-admin.php:382
+#, php-format
+msgid "%1$d image will be described. Today's limit: %2$d left."
+msgid_plural "%1$d images will be described. Today's limit: %2$d left."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of images, 2: images left today
+#: includes/class-zaat-admin.php:100
+#: includes/class-zaat-admin.php:379
+#, php-format
+msgid "%1$d image has no text, but today's limit has %2$d left: the first %2$d will be described."
+msgid_plural "%1$d images have no text, but today's limit has %2$d left: the first %2$d will be described."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images
+#: includes/class-zaat-admin.php:102
+#: includes/class-zaat-admin.php:388
+#, php-format
+msgid "%d more image cannot be written by AI (a file type such as SVG, or content restrictions). Write those by hand."
+msgid_plural "%d more images cannot be written by AI (file types such as SVG, or content restrictions). Write those by hand."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images
+#: includes/class-zaat-admin.php:104
+#: includes/class-zaat-admin.php:210
+#, php-format
+msgid "of which %d cannot be written by AI"
+msgid_plural "of which %d cannot be written by AI"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-zaat-admin.php:105
+#: includes/class-zaat-admin.php:376
+msgid "Today's limit has been reached. It starts again tomorrow, or you can raise it on the Settings tab."
+msgstr ""
+
+#: includes/class-zaat-admin.php:106
+msgid "Counting the images…"
+msgstr ""
+
+#. translators: 1: images done, 2: all images
+#: includes/class-zaat-admin.php:108
+#, php-format
+msgid "%1$d / %2$d image"
+msgid_plural "%1$d / %2$d images"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: minutes
+#: includes/class-zaat-admin.php:110
+#, php-format
+msgid "about %d min left"
+msgstr ""
+
+#: includes/class-zaat-admin.php:111
+msgid "less than a minute left"
+msgstr ""
+
+#: includes/class-zaat-admin.php:112
+#: includes/class-zaat-admin.php:405
+msgid "Pause"
+msgstr ""
+
+#: includes/class-zaat-admin.php:113
+msgid "Continue"
+msgstr ""
+
+#: includes/class-zaat-admin.php:114
+#: includes/class-zaat-admin.php:406
+msgid "Stop"
+msgstr ""
+
+#: includes/class-zaat-admin.php:115
+msgid "Pausing after this image…"
+msgstr ""
+
+#: includes/class-zaat-admin.php:116
+msgid "Paused. Press \"Continue\" to go on."
+msgstr ""
+
+#: includes/class-zaat-admin.php:117
+msgid "The texts written so far are kept; press the button again to continue."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-zaat-admin.php:119
+#, php-format
+msgid "Busy: this image is sent again in %d second… (\"Stop\" works while waiting.)"
+msgid_plural "Busy: this image is sent again in %d seconds… (\"Stop\" works while waiting.)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-zaat-admin.php:120
+msgid "Finished."
+msgstr ""
+
+#. translators: 1: images done, 2: all images
+#: includes/class-zaat-admin.php:122
+#, php-format
+msgid "Stopped at %1$d of %2$d image."
+msgid_plural "Stopped at %1$d of %2$d images."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: written, 2: decorative, 3: failed, 4: skipped
+#: includes/class-zaat-admin.php:124
+#, php-format
+msgid "%1$d written, %2$d decorative, %3$d failed, %4$d skipped."
+msgstr ""
+
+#: includes/class-zaat-admin.php:125
+msgid "Next: read the new texts with their images under \"Waiting for your check\" and press \"Checked\"."
+msgstr ""
+
+#: includes/class-zaat-admin.php:126
+msgid "Alternative text typed directly into an Image block is separate. If it is left empty, the text of the media library is added when the page is shown (Settings)."
+msgstr ""
+
+#. translators: 1: number of images, 2: reason
+#: includes/class-zaat-admin.php:128
+#, php-format
+msgid "%1$d × %2$s"
+msgstr ""
+
+#: includes/class-zaat-admin.php:129
+msgid "Written"
+msgstr ""
+
+#: includes/class-zaat-admin.php:130
+#: includes/class-zaat-media.php:208
+msgid "Decorative"
+msgstr ""
+
+#: includes/class-zaat-admin.php:131
+msgid "Failed"
+msgstr ""
+
+#: includes/class-zaat-admin.php:132
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-zaat-admin.php:133
+msgid "Waiting"
+msgstr ""
+
+#: includes/class-zaat-admin.php:135
+msgid "Try again"
+msgstr ""
+
+#: includes/class-zaat-admin.php:136
+msgid "Checked"
+msgstr ""
+
+#: includes/class-zaat-admin.php:137
+msgid "Checked. It leaves this list next time."
+msgstr ""
+
+#: includes/class-zaat-admin.php:138
+msgid "Saving…"
+msgstr ""
+
+#: includes/class-zaat-admin.php:139
+msgid "Saved. It counts as checked."
+msgstr ""
+
+#. translators: %s: file name
+#: includes/class-zaat-admin.php:141
+#, php-format
+msgid "Alternative text of %s"
+msgstr ""
+
+#. translators: %s: file name
+#: includes/class-zaat-admin.php:143
+#, php-format
+msgid "Show %s larger"
+msgstr ""
+
+#: includes/class-zaat-admin.php:144
+msgid "Close"
+msgstr ""
+
+#: includes/class-zaat-admin.php:145
+msgid "Checking…"
+msgstr ""
+
+#: includes/class-zaat-admin.php:146
+msgid "An API key usually starts with \"sk-ant-\" and has no spaces. Check it (it can still be saved)."
+msgstr ""
+
+#: includes/class-zaat-admin.php:147
+msgid "Enter a number from 1 to 5000."
+msgstr ""
+
+#. translators: %d: number of images checked
+#: includes/class-zaat-admin.php:149
+#, php-format
+msgid "%d text was marked as checked."
+msgid_plural "%d texts were marked as checked."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-zaat-admin.php:150
+msgid "Alternative text by AI"
+msgstr ""
+
+#: includes/class-zaat-admin.php:151
+msgid "Also save it to the image in the media library"
+msgstr ""
+
+#: includes/class-zaat-admin.php:152
+msgid "On: the text goes into this block and into the media library (used the next time the image is added). Off: this block only."
+msgstr ""
+
+#: includes/class-zaat-admin.php:153
+msgid "Only images from the media library can be described. Replace the image with one from the media library first."
+msgstr ""
+
+#: includes/class-zaat-admin.php:154
+msgid "Use the text of the media library"
+msgstr ""
+
+#. translators: %s: the alternative text saved in the media library
+#: includes/class-zaat-admin.php:156
+#, php-format
+msgid "The media library already has a text for this image (no AI needed): %s"
+msgstr ""
+
+#: includes/class-zaat-admin.php:157
+msgid "The text of the media library was put into this block."
+msgstr ""
+
+#: includes/class-zaat-admin.php:173
+msgid "Generate"
+msgstr ""
+
+#: includes/class-zaat-admin.php:175
+msgid "Settings"
+msgstr ""
+
+#: includes/class-zaat-admin.php:180
+msgid "Alternative text (alt) describes an image for people who cannot see it, and for image search. Claude writes it; you check it."
+msgstr ""
+
+#: includes/class-zaat-admin.php:182
+msgid "Sections of this screen"
+msgstr ""
+
+#: includes/class-zaat-admin.php:202
+#: includes/class-zaat-admin.php:352
+msgid "Images"
+msgstr ""
+
+#: includes/class-zaat-admin.php:203
+msgid "Without alternative text"
+msgstr ""
+
+#: includes/class-zaat-admin.php:204
+#: includes/class-zaat-media.php:207
+msgid "Written by AI, not checked"
+msgstr ""
+
+#: includes/class-zaat-admin.php:230
+msgid "You can use this after step 1 (the API key on the Settings tab)."
+msgstr ""
+
+#: includes/class-zaat-admin.php:242
+msgid "Getting started: 3 steps"
+msgstr ""
+
+#: includes/class-zaat-admin.php:247
+msgid "Enter your API key"
+msgstr ""
+
+#: includes/class-zaat-admin.php:249
+msgid "Done: a key is saved."
+msgstr ""
+
+#: includes/class-zaat-admin.php:251
+msgid "Claude writes the texts with your own Anthropic account. Create a key in the Anthropic Console and paste it on the Settings tab. A paid account is needed; the usage fees follow Anthropic's pricing."
+msgstr ""
+
+#: includes/class-zaat-admin.php:254
+msgid "Enter the API key"
+msgstr ""
+
+#: includes/class-zaat-admin.php:256
+msgid "Ask an administrator of this site to enter the key."
+msgstr ""
+
+#: includes/class-zaat-admin.php:258
+#: includes/class-zaat-admin.php:506
+msgid "Anthropic Console"
+msgstr ""
+
+#: includes/class-zaat-admin.php:258
+#: includes/class-zaat-admin.php:506
+#: includes/class-zaat-admin.php:507
+#: includes/class-zaat-admin.php:521
+#: includes/class-zaat-admin.php:618
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:266
+msgid "Try one image"
+msgstr ""
+
+#. translators: %s: file name
+#: includes/class-zaat-admin.php:274
+#, php-format
+msgid "The newest image without text: %s"
+msgstr ""
+
+#. translators: %s: file name
+#: includes/class-zaat-admin.php:275
+msgid "Try this image"
+msgstr ""
+
+#: includes/class-zaat-admin.php:282
+msgid "Every image already has alternative text. Upload an image, then try it here or in the media details."
+msgstr ""
+
+#: includes/class-zaat-admin.php:289
+msgid "Fill in the rest"
+msgstr ""
+
+#: includes/class-zaat-admin.php:293
+#: includes/class-zaat-admin.php:295
+msgid "Generate for all"
+msgstr ""
+
+#: includes/class-zaat-admin.php:300
+#: includes/class-zaat-admin.php:302
+msgid "Turn on \"automatic on upload\""
+msgstr ""
+
+#: includes/class-zaat-admin.php:333
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:338
+msgctxt "month of the upload"
+msgid "F Y"
+msgstr ""
+
+#: includes/class-zaat-admin.php:349
+msgid "Generate for all images without alternative text"
+msgstr ""
+
+#: includes/class-zaat-admin.php:350
+msgid "Images that already have alternative text are never changed here (to rewrite one, use \"Regenerate with AI\" on that image). Each image is sent one at a time from this page."
+msgstr ""
+
+#: includes/class-zaat-admin.php:354
+msgid "All images"
+msgstr ""
+
+#: includes/class-zaat-admin.php:356
+msgid "Attached to"
+msgstr ""
+
+#: includes/class-zaat-admin.php:363
+msgid "Uploaded in"
+msgstr ""
+
+#. translators: %d: number of images
+#: includes/class-zaat-admin.php:389
+msgid "Show the images without text in the list"
+msgstr ""
+
+#: includes/class-zaat-admin.php:412
+msgid "Keep this page open while it runs. If you close it, it stops; the texts written so far are kept."
+msgstr ""
+
+#: includes/class-zaat-admin.php:418
+#: includes/class-zaat-admin.php:442
+msgid "Image"
+msgstr ""
+
+#: includes/class-zaat-admin.php:419
+#: includes/class-zaat-admin.php:443
+msgid "File"
+msgstr ""
+
+#: includes/class-zaat-admin.php:420
+msgid "Result"
+msgstr ""
+
+#: includes/class-zaat-admin.php:422
+#: includes/class-zaat-admin.php:445
+msgid "Actions"
+msgstr ""
+
+#: includes/class-zaat-admin.php:434
+msgid "Waiting for your check"
+msgstr ""
+
+#: includes/class-zaat-admin.php:435
+msgid "Nothing is waiting for your check."
+msgstr ""
+
+#: includes/class-zaat-admin.php:437
+msgid "Texts the AI wrote, newest first (up to 50). Read each one with the image (press the picture to see it larger): edit it in place (it is saved when you leave the field), or press \"Checked\"."
+msgstr ""
+
+#: includes/class-zaat-admin.php:438
+msgid "Mark all shown as checked"
+msgstr ""
+
+#: includes/class-zaat-admin.php:468
+msgid "Not checked yet."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-zaat-admin.php:474
+#, php-format
+msgid "(checked %s)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:482
+msgid "Best with detailed photos and images with words. Recommended."
+msgstr ""
+
+#: includes/class-zaat-admin.php:483
+msgid "A little less detail, quicker."
+msgstr ""
+
+#: includes/class-zaat-admin.php:484
+msgid "For simple images and many images at once."
+msgstr ""
+
+#: includes/class-zaat-admin.php:491
+msgid "API key"
+msgstr ""
+
+#: includes/class-zaat-admin.php:494
+msgid "Anthropic API key"
+msgstr ""
+
+#: includes/class-zaat-admin.php:497
+msgid "Set in wp-config.php"
+msgstr ""
+
+#: includes/class-zaat-admin.php:498
+msgid "The key is set by ZAAT_API_KEY in wp-config.php."
+msgstr ""
+
+#: includes/class-zaat-admin.php:501
+msgid "Saved. Only a new key you enter here replaces it."
+msgstr ""
+
+#: includes/class-zaat-admin.php:502
+msgid "Save the key and check it"
+msgstr ""
+
+#: includes/class-zaat-admin.php:505
+msgid "Create a key in the Anthropic Console (a paid account is needed; the usage fees follow Anthropic's pricing)."
+msgstr ""
+
+#: includes/class-zaat-admin.php:507
+msgid "Pricing"
+msgstr ""
+
+#: includes/class-zaat-admin.php:510
+msgid "Delete the saved key"
+msgstr ""
+
+#: includes/class-zaat-admin.php:515
+msgid "Check the key"
+msgstr ""
+
+#: includes/class-zaat-admin.php:520
+msgid "The image (a reduced copy) and its file name, title, caption, description and the title of the page it is attached to are sent to Anthropic (api.anthropic.com). If you handle photos of people, consider mentioning this in your privacy policy. Names of people are never written."
+msgstr ""
+
+#: includes/class-zaat-admin.php:521
+msgid "Anthropic Privacy Policy"
+msgstr ""
+
+#: includes/class-zaat-admin.php:529
+msgid "How the texts are written"
+msgstr ""
+
+#: includes/class-zaat-admin.php:532
+#: includes/class-zaat-admin.php:534
+msgid "Model"
+msgstr ""
+
+#: includes/class-zaat-admin.php:542
+msgid "Language of the texts"
+msgstr ""
+
+#: includes/class-zaat-admin.php:544
+msgid "Same as the site"
+msgstr ""
+
+#. translators: %s: the language of the site, Japanese or English
+#: includes/class-zaat-admin.php:545
+#: includes/class-zaat-settings.php:243
+#: includes/class-zaat-settings.php:244
+msgid "Japanese"
+msgstr ""
+
+#. translators: %s: the language of the site, Japanese or English
+#: includes/class-zaat-admin.php:546
+#: includes/class-zaat-settings.php:243
+#: includes/class-zaat-settings.php:245
+msgid "English"
+msgstr ""
+
+#: includes/class-zaat-admin.php:548
+msgid "\"Same as the site\": Japanese when the site language is Japanese, English otherwise."
+msgstr ""
+
+#: includes/class-zaat-admin.php:551
+#: includes/class-zaat-admin.php:553
+msgid "Length"
+msgstr ""
+
+#: includes/class-zaat-admin.php:554
+msgid "Standard (about 125 characters; 80 in Japanese)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:555
+msgid "Short (about 60 characters; 40 in Japanese)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:559
+msgid "Context"
+msgstr ""
+
+#: includes/class-zaat-admin.php:560
+msgid "Use the text around the image"
+msgstr ""
+
+#: includes/class-zaat-admin.php:561
+msgid "The title, caption and description of the image and the title of the page it is attached to are also sent. The file name is always sent. The current alternative text is never sent."
+msgstr ""
+
+#: includes/class-zaat-admin.php:564
+#: includes/class-zaat-admin.php:566
+msgid "Decorative images"
+msgstr ""
+
+#: includes/class-zaat-admin.php:567
+msgid "Leave the text empty (recommended: screen readers skip them)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:568
+msgid "Still write a short description"
+msgstr ""
+
+#: includes/class-zaat-admin.php:569
+msgid "Dividers, background textures and ornaments that carry no meaning."
+msgstr ""
+
+#: includes/class-zaat-admin.php:576
+msgid "Automatic and limits"
+msgstr ""
+
+#: includes/class-zaat-admin.php:579
+msgid "On upload"
+msgstr ""
+
+#: includes/class-zaat-admin.php:580
+msgid "Write the text automatically when an image is uploaded"
+msgstr ""
+
+#: includes/class-zaat-admin.php:581
+msgid "Only for images without text. It counts toward the daily limit, and the texts wait for your check like the others."
+msgstr ""
+
+#: includes/class-zaat-admin.php:584
+msgid "Images in posts"
+msgstr ""
+
+#: includes/class-zaat-admin.php:585
+msgid "Fill the empty alternative text of images in posts and pages with the text of the media library when they are shown"
+msgstr ""
+
+#: includes/class-zaat-admin.php:586
+msgid "Your site's HTML is not rewritten: the text is only added when a page is shown. Images already placed in posts keep their own text when they have one."
+msgstr ""
+
+#: includes/class-zaat-admin.php:589
+msgid "Daily limit"
+msgstr ""
+
+#: includes/class-zaat-admin.php:590
+msgid "images a day"
+msgstr ""
+
+#. translators: 1: images today, 2: images this month, 3: input tokens, 4: output tokens
+#: includes/class-zaat-admin.php:596
+#, php-format
+msgid "1 to 5000. Today: %1$d images. This month: %2$d images (about %3$s input and %4$s output tokens, approximate)."
+msgstr ""
+
+#: includes/class-zaat-admin.php:606
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: includes/class-zaat-admin.php:607
+msgid "Also delete the records of this plugin (which texts the AI wrote)"
+msgstr ""
+
+#: includes/class-zaat-admin.php:608
+msgid "The alternative texts themselves are never deleted: they stay with your images."
+msgstr ""
+
+#: includes/class-zaat-admin.php:612
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-zaat-admin.php:616
+msgid "Need help with AI on your site?"
+msgstr ""
+
+#: includes/class-zaat-admin.php:617
+msgid "ZA-ONE builds websites and small AI automations for shops and companies: answering forms, sorting inquiries, writing texts like these."
+msgstr ""
+
+#: includes/class-zaat-admin.php:618
+msgid "About ZA-ONE"
+msgstr ""
+
+#: includes/class-zaat-client.php:93
+#: includes/class-zaat-rest.php:151
+msgid "No API key is saved yet. Enter it on the Settings tab."
+msgstr ""
+
+#. translators: %d: daily limit
+#: includes/class-zaat-client.php:100
+#, php-format
+msgid "Today's limit of %d image has been reached. It starts again tomorrow, or you can raise it on the Settings tab."
+msgid_plural "Today's limit of %d images has been reached. It starts again tomorrow, or you can raise it on the Settings tab."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-zaat-client.php:105
+msgid "The API key is wrong. Enter it again on the Settings tab."
+msgstr ""
+
+#: includes/class-zaat-client.php:109
+#: includes/class-zaat-settings.php:220
+msgid "This key cannot be used. Check the balance and permissions of your Anthropic account."
+msgstr ""
+
+#: includes/class-zaat-client.php:113
+msgid "This model cannot be used with your key. Choose another model on the Settings tab."
+msgstr ""
+
+#: includes/class-zaat-client.php:118
+msgid "The service is busy or could not be reached. Wait a moment and press the button again."
+msgstr ""
+
+#: includes/class-zaat-client.php:123
+msgid "The image could not be sent (type or size). Try another size of the image, or write the text yourself."
+msgstr ""
+
+#: includes/class-zaat-client.php:126
+msgid "This image could not be processed (content restrictions). Write the text yourself."
+msgstr ""
+
+#: includes/class-zaat-client.php:130
+msgid "The answer could not be read. Press the button again, or write the text yourself."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-zaat-client.php:134
+#, php-format
+msgid "Something went wrong (HTTP %d). Wait a moment and try again."
+msgstr ""
+
+#: includes/class-zaat-image.php:88
+#: includes/class-zaat-state.php:132
+msgid "This file type is not supported. Only JPEG, PNG, GIF and WebP images can be described."
+msgstr ""
+
+#: includes/class-zaat-image.php:101
+#: includes/class-zaat-image.php:197
+msgid "The image file was not found on the server. Upload the image again."
+msgstr ""
+
+#: includes/class-zaat-image.php:150
+msgid "Images cannot be made smaller on this server, so they cannot be sent (GD or Imagick is needed)."
+msgstr ""
+
+#: includes/class-zaat-image.php:152
+msgid "The image is too large to send and could not be made smaller on this server."
+msgstr ""
+
+#: includes/class-zaat-media.php:191
+msgid "Not an image"
+msgstr ""
+
+#: includes/class-zaat-media.php:198
+msgid "AI cannot read this file type: write the text by hand."
+msgstr ""
+
+#: includes/class-zaat-media.php:205
+msgid "Has text"
+msgstr ""
+
+#: includes/class-zaat-media.php:206
+msgid "Missing"
+msgstr ""
+
+#: includes/class-zaat-media.php:240
+msgid "Alt text: all"
+msgstr ""
+
+#: includes/class-zaat-media.php:241
+msgid "Alt text: missing"
+msgstr ""
+
+#: includes/class-zaat-media.php:242
+msgid "Alt text: written by AI, not checked"
+msgstr ""
+
+#: includes/class-zaat-media.php:244
+msgid "Filter by alt text"
+msgstr ""
+
+#: includes/class-zaat-settings.php:51
+msgid "Standard (most accurate)"
+msgstr ""
+
+#: includes/class-zaat-settings.php:52
+msgid "Fast"
+msgstr ""
+
+#: includes/class-zaat-settings.php:53
+msgid "Fastest and lightest"
+msgstr ""
+
+#. translators: %d: the daily limit that stays
+#: includes/class-zaat-settings.php:151
+#, php-format
+msgid "The daily limit was empty or not a number, so it stays at %d."
+msgstr ""
+
+#. translators: 1: the number that was typed, 2: the number that was saved
+#: includes/class-zaat-settings.php:157
+#, php-format
+msgid "The daily limit must be from 1 to 5000, so %1$s was saved as %2$d."
+msgstr ""
+
+#: includes/class-zaat-settings.php:193
+msgid "The API key does not look right: it usually starts with \"sk-ant-\" and has no spaces. It was saved anyway; check it and enter it again if needed."
+msgstr ""
+
+#: includes/class-zaat-settings.php:198
+msgid "The key in wp-config.php (ZAAT_API_KEY) is used instead of the one you entered."
+msgstr ""
+
+#: includes/class-zaat-settings.php:203
+msgid "Next: try one image on the \"Generate\" tab"
+msgstr ""
+
+#: includes/class-zaat-settings.php:209
+msgid "The API key was deleted."
+msgstr ""
+
+#: includes/class-zaat-settings.php:216
+msgid "The API key works."
+msgstr ""
+
+#: includes/class-zaat-settings.php:218
+msgid "The API key is wrong. Copy it again from the Anthropic Console and save it."
+msgstr ""
+
+#: includes/class-zaat-settings.php:222
+msgid "The key could not be checked (no connection). Try \"Check the key\" again later."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-zaat-settings.php:225
+#, php-format
+msgid "The key could not be checked (HTTP %d). Try \"Check the key\" again later."
+msgstr ""
+
+#. translators: %s: the language of the site, Japanese or English
+#: includes/class-zaat-settings.php:243
+#, php-format
+msgid "site language (%s)"
+msgstr ""
+
+#. translators: 1: model name, 2: language, 3: length, 4: automatic on/off, 5: daily limit
+#: includes/class-zaat-settings.php:249
+#, php-format
+msgid "Saved (%1$s, %2$s, %3$s, %4$s, up to %5$d images a day)."
+msgstr ""
+
+#: includes/class-zaat-settings.php:252
+msgid "short"
+msgstr ""
+
+#: includes/class-zaat-settings.php:252
+msgid "standard length"
+msgstr ""
+
+#: includes/class-zaat-settings.php:253
+msgid "automatic on upload: on"
+msgstr ""
+
+#: includes/class-zaat-settings.php:253
+msgid "automatic on upload: off"
+msgstr ""
+
+#: includes/class-zaat-state.php:122
+msgid "This is not an image of the media library."
+msgstr ""
+
+#: includes/class-zaat-state.php:139
+msgid "This image is being written right now. Wait a moment; it appears here when it is done."
+msgstr ""
+
+#: includes/class-zaat-state.php:201
+msgid "This image already has alternative text. To replace it, use \"Regenerate with AI\" on the image."
+msgstr ""
+
+#: includes/class-zaat-state.php:224
+msgid "There is nothing to undo for this image."
+msgstr ""
+
+#: includes/class-zaat-state.php:245
+msgid "This image has no alternative text to confirm. Write one, or mark it as decorative."
+msgstr ""
